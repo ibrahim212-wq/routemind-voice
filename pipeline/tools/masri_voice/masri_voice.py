@@ -497,8 +497,170 @@ class Told:
         self.said.add((int(leg), int(step)))
 
 
+def place_instruction(step_lines, prog_step, text, dag, same_route=True):
+    """THENGUARD (2026-11-10, docs/fixes-2026-11.md, flag `then_guard`): where an SDK voice instruction sits on
+    the leg, and whether that step is CERTAIN. The lookup is the hosts' (MasriRoute.kt / .swift `place`):
+    (text, distanceAlongGeometry within 1 m) on the progress's step, then on the next one. Mapbox repeats the
+    same generic final line ("Turn right." at one fixed distance) on many steps of a leg, so a progress that
+    is not the instruction's own step (Android: one status behind / frozen while the screen is paused; iOS /
+    CarPlay: the progress and the voice streams race; any platform: the first line of a NEW route placed on
+    the old route's progress) can land on a TWIN — whose step+2 is not the maneuver after this one. The text
+    only proves the FIRST part of the line; the "then" part is the twin's.
+
+    `step_lines[k]` = [(text, distanceAlongGeometry)] of step k. Returns (step, index, certain) or None
+    (not placeable: the host keeps its fallback). certain = the line has no twin on any OTHER step of the leg
+    AND the progress is the installed route's (`same_route`)."""
+    def index_in(k):
+        if k < 0 or k >= len(step_lines):
+            return -1
+        for i, (t, d) in enumerate(step_lines[k]):
+            if t == text and abs(d - dag) < 1.0:
+                return i
+        return -1
+    s = prog_step
+    vi = index_in(s)
+    if vi < 0 and index_in(s + 1) >= 0:
+        s += 1
+        vi = index_in(s)
+    if vi < 0:
+        return None
+    twin = any(k != s and index_in(k) >= 0 for k in range(len(step_lines)))
+    return s, vi, (not twin) and bool(same_route)
+
+
+def line_steps(step_lines, text, dag):
+    """Every (step, index) of the leg that carries (text, distanceAlongGeometry within 1 m) — the placed step and
+    its twins, in step order (the first matching index of each step, as the lookup takes it)."""
+    out = []
+    for k, lines in enumerate(step_lines):
+        for i, (t, d) in enumerate(lines):
+            if t == text and abs(d - dag) < 1.0:
+                out.append((k, i))
+                break
+    return out
+
+
+def uncertain_line(maneuvers, step_lines, text, dag, arabic, fem=False, last_leg=True, can_say=None):
+    """THENGUARD, an UNCERTAIN placement (a twin exists; the progress IS the installed route's — another route's
+    progress gets no line at all): the line every candidate step agrees on, or "" (the host keeps the PROVIDER's
+    own text). A twin's maneuver data can differ from the true step's in the FIRST part too — a roundabout exit
+    gloss from another banner's degrees («يعني هتلف شمال» / «يعني هتطلع يمين»), another road name, another kind —
+    so the line is composed on EVERY step carrying (text, dag) and spoken only when all of them say the same
+    words (plain text). Each is composed with no memory (the whole picture), no then-clause, the variant of the
+    FIRST candidate (independent of where the lookup landed), and nothing is recorded as told (the caller's memory
+    is untouched: which maneuver was announced is not proven)."""
+    cands = line_steps(step_lines, text, dag)
+    if not cands:
+        return ""
+    v = cands[0][0] + cands[0][1]
+    out = None
+    for k, i in cands:
+        n = len(step_lines[k])
+        if arabic:
+            l = route_line(maneuvers, k, i, n, dag, fem, last_leg, v, None, 0, can_say, False)
+        else:
+            l = route_line_en(maneuvers, k, i, n, dag, last_leg, Told(), 0, False, can_say, False)
+        if not l:
+            return ""
+        if out is None:
+            out = l
+        elif plain(l) != plain(out):
+            return ""
+    return out
+
+
+def place_instruction_route(legs_lines, prog_leg, prog_step, text, dag, same_route=True):
+    """THENMULTILEG (2026-11-11, flag `then_multileg`): place_instruction on the progress's LEG — and the step is
+    certain only when no step of ANY other leg carries (text, dag) either. A multi-leg route (stops) repeats the
+    generic «Turn right.» at one distance on its legs too, and a progress on leg k (stale / frozen / one status off
+    at the waypoint) lands the next leg's instruction on leg k's twin — unique WITHIN leg k, so place_instruction
+    called it certain and the «then» came from leg k's step+2. `legs_lines[k]` = leg k's step_lines. None = not
+    placeable on the progress's leg."""
+    if prog_leg < 0 or prog_leg >= len(legs_lines):
+        return None
+    p = place_instruction(legs_lines[prog_leg], prog_step, text, dag, same_route)
+    if p is None:
+        return None
+    s, i, certain = p
+    return s, i, certain and not on_other_leg(legs_lines, prog_leg, text, dag)
+
+
+def on_other_leg(legs_lines, leg, text, dag):
+    """THENMULTILEG: whether a step of ANOTHER leg of the route carries (text, dag within 1 m) — a twin across legs."""
+    for k in range(len(legs_lines)):
+        if k != leg and line_steps(legs_lines[k], text, dag):
+            return True
+    return False
+
+
+def uncertain_line_route(legs_mans, legs_lines, text, dag, arabic, fem=False, can_say=None):
+    """THENMULTILEG: uncertain_line over EVERY step of the ROUTE carrying (text, dag) — each composed on its own leg
+    (its own maneuvers, its own last-leg rule: an arrival on a leg before the last is a waypoint), all with the
+    variant of the route's FIRST candidate, no memory, no then-clause, nothing told. The line every candidate agrees
+    on (plain words), else "" (the provider's own text). One leg = uncertain_line exactly."""
+    cands = []
+    for li in range(len(legs_lines)):
+        for k, i in line_steps(legs_lines[li], text, dag):
+            cands.append((li, k, i))
+    if not cands:
+        return ""
+    v = cands[0][1] + cands[0][2]
+    out = None
+    for li, k, i in cands:
+        n = len(legs_lines[li][k])
+        last = li == len(legs_lines) - 1
+        if arabic:
+            l = route_line(legs_mans[li], k, i, n, dag, fem, last, v, None, 0, can_say, False)
+        else:
+            l = route_line_en(legs_mans[li], k, i, n, dag, last, Told(), 0, False, can_say, False)
+        if not l:
+            return ""
+        if out is None:
+            out = l
+        elif plain(l) != plain(out):
+            return ""
+    return out
+
+
+def delivered(own_text, own_dag, text, dag):
+    """THENORDER (2026-11-11, flag `then_ios_order`, iOS): the progress DELIVERED this instruction. In
+    MapboxNavigationCore 3.24.3 the spoken instruction is built from the same NavNative status as the progress the
+    navigator sends just before it (StatusProcessor.process → send(RouteProgressState) → handleRouteProgressUpdates
+    → send(SpokenInstructionState)): RouteStepProgress.currentSpokenInstruction of THAT progress is this very
+    instruction. `own_text` / `own_dag` = the progress's own spoken instruction (None = it carries none)."""
+    return own_text is not None and own_text == text and abs(own_dag - dag) < 1.0
+
+
+def place_delivered(step_lines, step, text, dag, same_route=True):
+    """THENORDER: the instruction on the delivering progress's OWN step — never a lookup on another step. None = that
+    step does not carry (text, dag): the progress is a MIXED snapshot (3.24.3 StatusProcessor.updateIndices applies
+    a status to whatever progress is stored, with no route-id check, so around a route switch a progress can carry one
+    route's struct with the other route's step index and instruction) — the host speaks the provider's own text.
+    certain as place_instruction: no twin on another step of the leg AND the installed route's."""
+    if step < 0 or step >= len(step_lines):
+        return None
+    vi = -1
+    for i, (t, d) in enumerate(step_lines[step]):
+        if t == text and abs(d - dag) < 1.0:
+            vi = i
+            break
+    if vi < 0:
+        return None
+    twin = False
+    for k in range(len(step_lines)):
+        if k == step:
+            continue
+        for t, d in step_lines[k]:
+            if t == text and abs(d - dag) < 1.0:
+                twin = True
+                break
+        if twin:
+            break
+    return step, vi, (not twin) and bool(same_route)
+
+
 def route_line(maneuvers, step_idx, instr_idx, instr_count, dist_m, fem=False, last_leg=True, variant=None,
-               told=None, leg=0, can_say=None):
+               told=None, leg=0, can_say=None, then_ok=True):
     """The line for voice instruction `instr_idx` (of `instr_count`) on step `step_idx`.
 
     maneuvers[k] = (Maneuver at the START of step k, length of step k). The instruction announces
@@ -506,12 +668,13 @@ def route_line(maneuvers, step_idx, instr_idx, instr_count, dist_m, fem=False, l
     next maneuver (the host then keeps its fallback). With `told` (a Told, already synced to the
     route) the line is staged — the whole picture once, then reminders — and what it said is recorded.
     `can_say(line)` (the host's clip bank): a short line the bank cannot play yet is spoken as the whole
-    picture — never in another voice."""
+    picture — never in another voice. `then_ok=False` (THENGUARD: the step is not certain — place_instruction)
+    = no "then" clause and no told-mark for the maneuver after; the next maneuver gets its own full line."""
     if step_idx + 1 >= len(maneuvers):
         return ""
     man = maneuvers[step_idx + 1][0]
     then_man, gap = None, None
-    if step_idx + 2 < len(maneuvers):
+    if then_ok and step_idx + 2 < len(maneuvers):
         then_man, gap = maneuvers[step_idx + 2][0], maneuvers[step_idx + 1][1]
     kind = instruction_kind(instr_idx, instr_count, dist_m)
     v = (step_idx + instr_idx) if variant is None else variant
@@ -622,16 +785,17 @@ def first_en(kind, man, dist_m, then_man=None, then_gap_m=None, last_leg=True, c
 
 
 def route_line_en(maneuvers, step_idx, instr_idx, instr_count, dist_m, last_leg=True, told=None, leg=0,
-                  provider_then=False, can_say=None):
+                  provider_then=False, can_say=None, then_ok=True):
     """The English counterpart of route_line, staged the same way: the whole picture the first time a maneuver is
     named (first_en), the brief line once told (brief_en), a CONTINUE line's banded distance. "" = nothing to place
     it on (no next maneuver, or no `told`) — the host then keeps the provider's text. Records what was told;
-    `provider_then` is kept for the hosts' signature (every line is composed now, so the composed line decides)."""
+    `provider_then` is kept for the hosts' signature (every line is composed now, so the composed line decides).
+    `then_ok=False` = no "then" clause and no told-mark for the maneuver after (THENGUARD, as route_line)."""
     if step_idx + 1 >= len(maneuvers):
         return ""
     man = maneuvers[step_idx + 1][0]
     then_man, gap = None, None
-    if step_idx + 2 < len(maneuvers):
+    if then_ok and step_idx + 2 < len(maneuvers):
         then_man, gap = maneuvers[step_idx + 2][0], maneuvers[step_idx + 1][1]
     kind = instruction_kind(instr_idx, instr_count, dist_m)
     if told is None:
@@ -642,7 +806,7 @@ def route_line_en(maneuvers, step_idx, instr_idx, instr_count, dist_m, last_leg=
         out = first_en(kind, man, dist_m, then_man, gap, last_leg, can_say)
     if kind != CONTINUE:
         told.mark(leg, step_idx + 1)
-        if then_included(kind, man, then_man, gap, last_leg) if out else provider_then:
+        if then_included(kind, man, then_man, gap, last_leg) if out else (provider_then and then_ok):
             told.mark(leg, step_idx + 2)
     return out
 

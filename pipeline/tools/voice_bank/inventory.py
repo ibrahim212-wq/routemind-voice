@@ -122,9 +122,16 @@ def corpus_counts(road_list):
     return ar, en, rd, lines, max(1, len(routes))
 
 
-def phrasebook_sha():
+def phrasebook_sha(data=None):
+    """sha256 of the phrasebook with LF line endings — the bytes Git stores and the mirror publishes, whatever this
+    checkout's own endings. The desk checks out CRLF (core.autocrlf): the raw-bytes hash froze the inventory with the
+    CRLF hash, the Actions build hashed the published LF copy, and every voice-bank run from 2026-11-11 to 2026-12-12
+    refused the inventory as "made from another phrasebook" (Drive Lab DL-064; tool/voice_bank_remote_parity.py §9).
+    `data` = the file's bytes (default: read it)."""
     import hashlib
-    return hashlib.sha256(open(os.path.join(mv.ROOT, "nav-spec", "masri_voice.json"), "rb").read()).hexdigest()
+    if data is None:
+        data = open(os.path.join(mv.ROOT, "nav-spec", "masri_voice.json"), "rb").read()
+    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
 
 
 def freeze(path):

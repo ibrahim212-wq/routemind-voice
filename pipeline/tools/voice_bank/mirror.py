@@ -193,9 +193,27 @@ def remote_tree(repo: str, tok: str | None):
     return head, commit["tree"]["sha"], {e["path"]: e["sha"] for e in tree["tree"] if e["type"] == "blob"}
 
 
+def ci_accepts(pipe: dict[str, bytes]) -> str | None:
+    """None when the Actions build will accept the frozen inventory (`inventory.ranked`: its "phrasebook" = the sha256
+    of the PUBLISHED phrasebook's bytes), else why not. A CRLF checkout once froze the CRLF bytes' hash while the
+    mirror published LF — every daily run refused it for a month (DL-064). Never publish what the CI refuses."""
+    try:
+        frozen = json.loads(pipe[PREFIX + INVENTORY].decode("utf-8"))["phrasebook"]
+    except (KeyError, ValueError) as e:
+        return f"the frozen inventory has no phrasebook hash ({e})"
+    published = sha256(pipe[PREFIX + "nav-spec/masri_voice.json"])
+    if frozen != published:
+        return (f"the frozen inventory's phrasebook hash {frozen[:12]} is not the published phrasebook's {published[:12]}"
+                " — the Actions build would refuse it")
+    return None
+
+
 def diff(repo: str, tok: str | None, ref: str | None):
     head, tree_sha, have = remote_tree(repo, tok)
     pipe, extra = wanted(ref)
+    why = ci_accepts(pipe)
+    if why:
+        raise SystemExit(f"[mirror] REFUSED: {why}")
     changed = {p: b for p, b in {**pipe, **extra}.items()
                if have.get(p) != git_blob_sha(b) and not p.endswith("SOURCE.json")}
     gone = [p for p in have if p.startswith(PREFIX) and p not in pipe]
