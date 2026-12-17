@@ -29,7 +29,7 @@
   "tools/voice_bank/ci/voice-bank.yml": "3c3bd7d0aa2a85ea920c2027ec5845688e60f31c5792ab5ac2f0a240578d12e1",
   "tools/voice_bank/daily.py": "4eaa57299cf6c9e4a10e638c05fa3887af87774c78fba9240e7694a52a59f797",
   "tools/voice_bank/en_say.py": "aead9d72b5491525c1c3504876198a8e2f220fdf0c1a7f74f607b0f53a82e5c7",
-  "tools/voice_bank/fixtures/published_keys.tsv": "b753fd2243bdaaa7578953494f620b9607caa7c91fde905ffbc7280d6bcee0ae",
+  "tools/voice_bank/fixtures/published_keys.tsv": "a5ea549d89de1c49323c9ff968c6d7aae8e62ac1a49f21078834713291ddba2a",
   "tools/voice_bank/gemini_tts.py": "2c87844054757512e2a5b4bb49727ac031ca9fc8ead7df44a41fe6a8b40818ad",
   "tools/voice_bank/inventory.py": "4afe549534f1910b62fb60c948a4050a20d85fc440546129e934748eab84bff9",
   "tools/voice_bank/mirror.py": "7aafd794247d5448c9c34d64f89703e3fe1fbe07353fa416f1abf30787874d21",

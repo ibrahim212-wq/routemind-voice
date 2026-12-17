@@ -16,6 +16,7 @@ ar	إنتي في الزحمة دلوقتي،	7aa405cc49051232
 ar	إنتي ماشية عكس الاتجاه، لفّي وارجعي أول ما تقدري.	aa0b7725a39ceb98
 ar	ادخل على الطريق من الشمال	1fb47eed1cb36155
 ar	ادخل على الطريق من الشمال،	bbd37fd36b53d3e1
+ar	ادخل على الطريق من اليمين	63f5628e60950826
 ar	ادخل على الطريق من اليمين،	da5c799bb0d2ca62
 ar	ادخلي على الطريق من الشمال	7b46ed49b6a7010e
 ar	ادخلي على الطريق من الشمال،	0d949b125b0b482a
@@ -97,6 +98,7 @@ ar	اكسر شمال جامد	441412a44c98533e
 ar	اكسر شمال جامد،	8626756bfe959cba
 ar	اكسر يمين جامد	a08dc04cfad4936f
 ar	اكسر يمين جامد،	56d17267d2741a9b
+ar	اكسري شمال جامد	8d16054c0775660d
 ar	اكسري شمال جامد،	2548a4b519a56939
 ar	اكسري يمين جامد	40550dd1edbebe5c
 ar	اكسري يمين جامد،	0ff943ecb3845440
@@ -483,7 +485,9 @@ ar	خُد النفق اللي على شمالك	dc3d5d38e5cd4974
 ar	خُد النفق اللي على يمينك	e20a89d596fa8d8f
 ar	خُد تالت مخرج	c71b35b947cc577d
 ar	خُد تالت مخرج،	e14ca6ef60bc1d89
+ar	خُد تامن مخرج	e51580d0d4deda17
 ar	خُد تامن مخرج،	1ee765f16953aa43
+ar	خُد تاني مخرج	7b704bf31057d9fc
 ar	خُد تاني مخرج،	7c2b9e1b35e577e0
 ar	خُد خامس مخرج	bda76f9248d17d39
 ar	خُد خامس مخرج،	a8af58a267ee99ed
@@ -545,6 +549,7 @@ ar	خُشّي دلوقتي	a425a903ac06ccdd
 ar	خُشّي دلوقتي،	1a471d2e2c09e0e9
 ar	خُشّي شمال	f308fd0b1f81cf58
 ar	خُشّي شمال دلوقتي	134791a8aa203b1b
+ar	خُشّي شمال دلوقتي،	3b09651e4bae4def
 ar	خُشّي شمال،	06142ebbc5c7f664
 ar	خُشّي على الطريق	37835a5dc0370838
 ar	خُشّي على الطريق شمال	fd2290f71b8a0cb2
@@ -563,6 +568,7 @@ ar	دلوقتي شمال،	f3dcbfa28605d5f0
 ar	دلوقتي يمين	842108450f3e0ddb
 ar	دلوقتي يمين،	64625c0f9080912f
 ar	دلوقتي، خليك شمال	96d0b955b563f9b8
+ar	دلوقتي، خليك شمال،	6fece559a5e3fe44
 ar	دلوقتي، خليك يمين	28fff32c1582ab47
 ar	دلوقتي، خليك يمين،	7f350227a75a3e93
 ar	دلوقتي، خليكي شمال	9534b00a5ffec919
@@ -571,6 +577,7 @@ ar	دلوقتي، خليكي يمين	987aac44664bdb8a
 ar	دلوقتي، خليكي يمين،	56483a415c44b66e
 ar	دلوقتي، شمال خالص	f6c92ee2e3c6a165
 ar	دلوقتي، شمال خالص،	523a4bdcdfb55e91
+ar	دلوقتي، على طول	9f036cc389189b37
 ar	دلوقتي، على طول،	fc738e12ff14ab63
 ar	دلوقتي، يمين خالص	44401d5ba820d988
 ar	دلوقتي، يمين خالص،	a589b604c093f8b4
@@ -598,6 +605,7 @@ ar	على الطريق الدائري،	f061e5691836ae1d
 ar	على الطريق الدولي الساحلى	7619322c60677bf7
 ar	على الطريق الدولي الساحلى،	52805166292a79a3
 ar	على الطريق الساحلى الدولى	4b05f066dc3b9bd2
+ar	على الطريق الساحلى الدولى الجديد	2a541f8870e8a405
 ar	على الطريق الساحلى الدولى،	b9cfde395618c4b6
 ar	على المحور المركزى	230ffcb691f730e5
 ar	على المحور المركزى،	d2015299f0d5fe11
@@ -605,11 +613,16 @@ ar	على امتداد شارع رمسيس	58f4e11b5c2ccfde
 ar	على امتداد شارع رمسيس،	6c98f8771ccc67da
 ar	على امتداد محور السادات	7f1923115ce712e4
 ar	على امتداد محور السادات،	333928f6eaa44ce8
+ar	على شارع 14 مايو	863f6b412781b068
+ar	على شارع 14 مايو،	513bee7ab4d24a14
+ar	على شارع 45	15d1369b01c8caad
 ar	على شارع ابو بكر الصديق	31dd9d8edebbb005
 ar	على شارع احمد الزمر	67f7aaa042337732
 ar	على شارع احمد الزمر،	81bba2c52d65c496
 ar	على شارع احمد حلمي	91c5c698c694466e
 ar	على شارع احمد حلمي،	2d46e3b5d5dfa30a
+ar	على شارع احمد زويل	921c7df5506f5c40
+ar	على شارع احمد زويل،	1ad85f7b5a216f0c
 ar	على شارع احمد عرابى	b8c11beecf3781ce
 ar	على شارع احمد عرابى،	ab41296c69871c6a
 ar	على شارع الاسكان القومى،	19d990bd47f7b5d2
@@ -617,6 +630,8 @@ ar	على شارع الاهرام	f9bfdc0b267a5917
 ar	على شارع الاهرام،	a5235bdc5ad80143
 ar	على شارع البحر الاعظم	57fa235545dd8d9a
 ar	على شارع البحر الاعظم،	191da156bf4205de
+ar	على شارع التجنيد	5a59f9ea1ca31279
+ar	على شارع التجنيد،	6626892954e3f9ad
 ar	على شارع التحرير	4c9336fc5703c744
 ar	على شارع التحرير،	13aae999d8d32c48
 ar	على شارع الترعه البولاقيه	be4a7a51c1c0f595
@@ -635,8 +650,16 @@ ar	على شارع الحجاز	e8869f00a35c768a
 ar	على شارع الحجاز،	14a97eae135e896e
 ar	على شارع الخليفه المأمون	4e8684de052e6453
 ar	على شارع الخليفه المأمون،	8ec91e83c0ac4927
+ar	على شارع الدخيله الصحراوى	f9e3f096c92a70ac
+ar	على شارع الدخيله الصحراوى،	3f2f7adbba6ba3b0
+ar	على شارع الرياح البحيرى	82598a799b935495
+ar	على شارع الرياح البحيرى،	0b916b9436f1f4a1
+ar	على شارع السادات	613e8cf634161ddc
+ar	على شارع السادات،	4a8a57ca2d4c43c0
 ar	على شارع السلام	e69fc8a38c91b1e5
 ar	على شارع السلام،	501c12fa15f7a711
+ar	على شارع السماد	07e2227fb70a9641
+ar	على شارع السماد،	0899a5d7e16ce935
 ar	على شارع السودان	4ea88c4903433b75
 ar	على شارع السودان،	a2c2ae1c9b082301
 ar	على شارع السيد الميرغنى	52ff1e5f060ba522
@@ -645,6 +668,8 @@ ar	على شارع الشهابيه	90f34fdaf1b37c78
 ar	على شارع الشهابيه،	90041dc9d6801084
 ar	على شارع الشهداء	c266c79aeaf852ad
 ar	على شارع الشهداء،	bce33e1a77cc05d9
+ar	على شارع الشهيد فريد سميكه	886811dd4599cbc5
+ar	على شارع الشهيد فريد سميكه،	ec81ae5b1af71ef1
 ar	على شارع العبور	f839207737fb9593
 ar	على شارع العبور،	a73bc7b3374357e7
 ar	على شارع العروبه	602d483eefe21dff
@@ -653,10 +678,16 @@ ar	على شارع الفسطاط	7b18b05a4803d420
 ar	على شارع الفسطاط،	01cc28589865d66c
 ar	على شارع القصر العيني	2ccfbd3852613ed7
 ar	على شارع القصر العيني،	556651d3e7b90283
+ar	على شارع اللواء محمد فوزي معاذ	7465905193f01e8c
+ar	على شارع اللواء محمد فوزي معاذ،	daf0871ed9006990
+ar	على شارع المخيم الدائم	c5b2a277fdd27139
+ar	على شارع المخيم الدائم،	839f98ee2571aded
 ar	على شارع المكس	db00699927cacd69
 ar	على شارع المكس،	7aed1965cf401f3d
 ar	على شارع الملك فيصل	abb2a4cfec253578
 ar	على شارع الملك فيصل،	a59de7fc3bc1b184
+ar	على شارع المنصوريه	7fa46fbf380f1b51
+ar	على شارع المنصوريه،	777df67396e703a5
 ar	على شارع الموقف	95c533e332903724
 ar	على شارع الموقف،	5fa116596ab64ba8
 ar	على شارع الميناء	2fe780ceb51a2902
@@ -665,55 +696,96 @@ ar	على شارع النزهه	9ac020d48ca12f43
 ar	على شارع النزهه،	2f5421ffd23dfeb7
 ar	على شارع النصر	336df796b4e9172d
 ar	على شارع النصر،	d5bfc55fd97dda59
+ar	على شارع النيل	301ba98d95605483
+ar	على شارع النيل،	ed8eabe1ffef6e77
+ar	على شارع الوفاء و الامل	8fb78bda476a898a
+ar	على شارع الوفاء و الامل،	ebc9b21dfa78946e
+ar	على شارع ام كلثوم	4e4cee59571b1a58
+ar	على شارع ام كلثوم،	ba6c9ec230d5f964
 ar	على شارع بورسعيد	d4317fb3476d86f8
 ar	على شارع بورسعيد،	156146e79ab9c904
 ar	على شارع ترعه الاسماعيليه	4be19486a2894545
 ar	على شارع ترعه الاسماعيليه،	d97482c24bef8a71
+ar	على شارع ترعه الشعراء	7937e5db4e528a3e
+ar	على شارع ترعه الشعراء،	4a851337d22d6bba
 ar	على شارع جامعه الدول العربيه	b1d22d314a846c02
 ar	على شارع جامعه الدول العربيه،	3d0bd701356f8206
 ar	على شارع جسر السويس	feeec95bdb5b9a4e
 ar	على شارع جسر السويس،	72dbb9ef90e9feea
 ar	على شارع جمال عبد الناصر	546b74fe27fed3f4
 ar	على شارع جمال عبد الناصر،	b996762903670358
+ar	على شارع حسن مأمون	254d0fe531eb4e92
+ar	على شارع حسن مأمون،	1a491acf41ae39f6
 ar	على شارع درب الاربعين	59c98ff36b080fd5
 ar	على شارع درب الاربعين،	9efa6df467bdd061
+ar	على شارع دكتور حسن الشريف	7e02a1a7514b66e6
+ar	على شارع دكتور حسن الشريف،	04891378ad392ca2
 ar	على شارع رمسيس	b371c00d4418cebc
 ar	على شارع رمسيس،	680559b383c2cc20
+ar	على شارع سعد باشا زغلول	064adee627491b54
+ar	على شارع سعد باشا زغلول،	970d62445539bab8
 ar	على شارع سعد زغلول	a8c3b8bee2aaa6b2
 ar	على شارع سعد زغلول،	f7344ee4ebb96a16
+ar	على شارع سعد سليم	bb5fc947c9b302f6
+ar	على شارع سعد سليم،	ddca47bf0cf6f612
 ar	على شارع شارل ديجول	7711fc97d50ba849
 ar	على شارع شارل ديجول،	9ce91251c679801d
 ar	على شارع شبرا	0106fa7a6ed379e4
 ar	على شارع شبرا،	fd2ef78836d5cbe8
+ar	على شارع شنن	56af86928b08c88a
+ar	على شارع شنن،	6c5cc4d29eadab6e
 ar	على شارع صلاح سالم	41be7041ed2263ed
+ar	على شارع صلاح سالم الجديد	813fb009ae167d08
+ar	على شارع صلاح سالم الجديد،	fbf08f17ceca8434
 ar	على شارع صلاح سالم،	22b4dc193ee4a799
+ar	على شارع عباس العقاد	ab092b7d35caac9f
+ar	على شارع عباس العقاد،	a27b3755acc5b9ab
 ar	على شارع عبد الحميد بدوى	ac7f91a53c86d45f
 ar	على شارع عبد الحميد بدوى،	18219f2fe91a9eeb
 ar	على شارع عبد المنعم رياض	f5db1889fa41e8b3
 ar	على شارع عبد المنعم رياض،	d3c86985567a5507
+ar	على شارع علي امين	8c24f2409b294496
+ar	على شارع علي امين،	575bdc40f9c83a32
 ar	على شارع عين الصيره	77070015f824de30
 ar	على شارع عين الصيره،	92e75ad72d603ddc
 ar	على شارع كفر الشيخ, طنطا	6a0435fe13ce0ec6
 ar	على شارع كفر الشيخ, طنطا،	668288dcfebffc82
 ar	على شارع كورنيش النيل	eaeddd712a85817d
 ar	على شارع كورنيش النيل،	fced56df34a1d789
+ar	على شارع لطفي السيد	8da0eacf73a0e14e
+ar	على شارع لطفي السيد،	f33dc602eff75dea
+ar	على شارع مبارك	09a1a0b52e6d2e9a
+ar	على شارع مبارك،	290292099c05cede
+ar	على شارع مجري العيون	865076c570408b2a
+ar	على شارع مجري العيون،	2557e8a94e52e00e
+ar	على شارع محمد متولي الشعراوي	b951c0c4be9816d2
+ar	على شارع محمد متولي الشعراوي،	887541b38df977b6
 ar	على شارع مصطفى كامل	10ddc51d441f1c68
 ar	على شارع مصطفى كامل،	9f06b955b8cc9614
+ar	على شارع مصطفي النحاس	21e330d4a9954b35
+ar	على شارع مصطفي النحاس،	a35fa99923157d41
 ar	على شارع معمل الالبان	b400a8e1465ba486
 ar	على شارع معمل الالبان،	2c344a2ed027ccc2
 ar	على شارع ملك حفني	26ad2267d61a4cd2
 ar	على شارع ملك حفني،	5a75b1af33b61db6
+ar	على شارع منشيه الجمل	bfbf8bd5ca613b77
+ar	على شارع منشيه الجمل،	172cba7418dd8123
 ar	على شارع نيوجيزة	1f176fea74ea6d89
 ar	على شارع نيوجيزة،	52538e0d731b8fdd
+ar	على شارع يوسف السباعى	7c7d0baad77b1a20
+ar	على شارع يوسف السباعى،	465c5664e1920c6c
 ar	على طريق أسوان العلاقى	d28c004c64c181a6
 ar	على طريق أسوان العلاقى،	7b5b4316bbcd49e2
 ar	على طريق ابو كبير, كفر صقر	3cd943c166c1e1f7
 ar	على طريق ابو كبير, كفر صقر،	d0a8539b2216cfa3
+ar	على طريق احمد ابو زيد	12656289e7b0e4ba
+ar	على طريق احمد ابو زيد،	c5d56fe9be9aa6fe
 ar	على طريق اسوان الزراعى الغربى	3408924b61299044
 ar	على طريق اسوان الزراعى الغربى،	5521b38d8c1b5d48
 ar	على طريق اسوان, ابو سمبل	b08f1537ef569c76
 ar	على طريق اسوان, ابو سمبل،	a9a1addc5b288192
 ar	على طريق اسوان, السد العالى	1c3d856be20e5ddd
+ar	على طريق اسوان, السد العالى،	ee203dd6aad319e9
 ar	على طريق اسيوط, الخارجه	a332466b8ba3fcb8
 ar	على طريق اسيوط, الخارجه،	90048753becd7944
 ar	على طريق اسيوط, قنا الزراعى	226c3e6ae7450472
@@ -722,6 +794,10 @@ ar	على طريق اسيوط, قنا الزراعي	226c3d6ae74502bf
 ar	على طريق اسيوط, قنا الزراعي،	7ecbfdbb3ffd97cb
 ar	على طريق اسيوط, قنا الصحراوى الغربى	37910e19f4dacdf9
 ar	على طريق اسيوط, قنا الصحراوى الغربى،	370ee1fbd5320b2d
+ar	على طريق اعمار	3d1f088c33601f5d
+ar	على طريق اعمار،	0ac288c2b5610d69
+ar	على طريق الإسماعيلية	6b00d2e412b12827
+ar	على طريق الإسماعيلية،	953d367c67b872f3
 ar	على طريق الاسكندرية, مرسى مطروح	cab1f6e08ead9e56
 ar	على طريق الاسكندرية, مرسى مطروح،	3b01d5d60a832172
 ar	على طريق الاسماعيليه, بورسعيد	53344722c7e4cd0c
@@ -730,8 +806,12 @@ ar	على طريق الاقصر, اسوان الغربى	0a9fc3cf77bec925
 ar	على طريق الاقصر, اسوان الغربى،	484794e5eea2ddd1
 ar	على طريق الاقصر, الخارجه	e0815e7e2cda3edd
 ar	على طريق الاقصر, الخارجه،	1743cfaf2ffd22e9
+ar	على طريق الاوتوستراد	d09a84b8474dfd4c
+ar	على طريق الاوتوستراد،	81a4a3598e809dd0
 ar	على طريق الباجور, القناطر الخيريه	d31e5c0bc5fb8bec
 ar	على طريق الباجور, القناطر الخيريه،	4ea5e667d8212c70
+ar	على طريق البترول	d34fbf0fdfa15836
+ar	على طريق البترول،	6089bc19948f1ad2
 ar	على طريق الجلالة	d6b8e54497a4fd7d
 ar	على طريق الجلالة،	d770ebbd91a0b389
 ar	على طريق الجيزة, الواحات البحريه	ef439835775835c4
@@ -750,6 +830,8 @@ ar	على طريق الزعفرانه, رأس غارب	bb0f141fd1030c3a
 ar	على طريق الزعفرانه, رأس غارب،	da4aa17447ae567e
 ar	على طريق الزقازيق, الاسماعيلية	f5d1bc428188b913
 ar	على طريق الزقازيق, الاسماعيلية،	787290946f39fd67
+ar	على طريق الزقازيق, الاسماعيليه	f5d60a42818d2674
+ar	على طريق الزقازيق, الاسماعيليه،	f052aca1363e95d8
 ar	على طريق الزقازيق, منيا القمح بنها	8cfc3df25c75cada
 ar	على طريق الزقازيق, منيا القمح بنها،	07bbdcb8d502009e
 ar	على طريق السادات الدائري	51acfebb059864ed
@@ -758,6 +840,8 @@ ar	على طريق السخنة	c3defca6d2de5edc
 ar	على طريق السخنة،	c58d156faf01acc0
 ar	على طريق السد العالى, اسوان	9df440720e985813
 ar	على طريق السد العالى, اسوان،	1fe900661eb77467
+ar	على طريق السنبلاوين الزقازيق الحر	cd93f3f79bbd3932
+ar	على طريق السنبلاوين الزقازيق الحر،	18c6893b2f7bd696
 ar	على طريق السويس, الاسماعيلية الصحراوى	5dca96a1c764c0dc
 ar	على طريق السويس, الاسماعيلية الصحراوى،	3ad42e80c56d5ec0
 ar	على طريق السويس, الاسماعيليه الصحراوى	971fd35aa4c3efb9
@@ -790,7 +874,15 @@ ar	على طريق الفرافرة, الواحات الداخلة	7eec394a1f6df
 ar	على طريق الفرافرة, الواحات الداخلة،	0b9153998dd20e3b
 ar	على طريق الفيوم, بنى سويف	84f9e57c552036fd
 ar	على طريق الفيوم, بنى سويف،	257cdca59e748d09
+ar	على طريق القاهرة, اسيوط الشرقى	2c0f1f2677952928
+ar	على طريق القاهرة, اسيوط الصحراوي،	2491c8a76a337236
+ar	على طريق القاهرة, الاسماعيليه الصحراوي	d8ae2813e6f4bc8c
+ar	على طريق القاهرة, الاسماعيليه الصحراوي،	299acae478d7b790
 ar	على طريق القاهرة, بلبيس الصحراوي	c8a3c6d7527d757a
+ar	على طريق القاهره, اسكندريه الزراعى القديم	30120e7409bb171c
+ar	على طريق القاهره, اسكندريه الزراعى القديم،	a561d4aca4925f80
+ar	على طريق القبارى السريع	ee2fa42f120edeca
+ar	على طريق القبارى السريع،	3345dcaacf6eb42e
 ar	على طريق القصير, قنا	27478f1ed9952f8e
 ar	على طريق القصير, قنا،	db7aca0a808ac4aa
 ar	على طريق القصير, مرسى علم	d3650fda71459a7b
@@ -801,11 +893,16 @@ ar	على طريق القنطره شرق, العريش	6163b3781b24b940
 ar	على طريق القنطره شرق, العريش،	36c680975ca4540c
 ar	على طريق المحله, طنطا	055fda71ad579999
 ar	على طريق المحله, طنطا،	42c39598a26f1c4d
+ar	على طريق المطار	2b7ca285484de07a
+ar	على طريق المطار،	6983d71163ed803e
 ar	على طريق المنصوره, السنبلاوين	79aab60b0ec32384
 ar	على طريق المنصوره, السنبلاوين،	72043f62ac541e08
 ar	على طريق المنصوره, ميت غمر	6d29ab9005c923b3
 ar	على طريق المنصوره, ميت غمر،	544a68c48e73c807
+ar	على طريق المنيا, الواسطي	95f3712e27ebf76f
+ar	على طريق المنيا, الواسطي،	af8ccba290df1e9b
 ar	على طريق الميناء	16e479a6ce3f3693
+ar	على طريق الميناء،	08476f1781db20e7
 ar	على طريق النصر	9650db55822e9fc8
 ar	على طريق النصر،	ecabe37e6ea39774
 ar	على طريق الواحات	8aaac89119b3c0a7
@@ -818,6 +915,8 @@ ar	على طريق الواسطى العلوى	730c320124b900da
 ar	على طريق الواسطى العلوى،	57549f30eca7a69e
 ar	على طريق ام زغيو	885f5e3991867e7e
 ar	على طريق ام زغيو،	36aef64f8e24687a
+ar	على طريق امبابه القناطر الزراعى	72af33cff45e3e89
+ar	على طريق امبابه القناطر الزراعى،	68676cba30fb08dd
 ar	على طريق بحيرة قارون	068cb297ab3a76e2
 ar	على طريق بحيرة قارون،	e1dcfd942fa56f66
 ar	على طريق برج العرب	da46b33eabbd9124
@@ -850,8 +949,12 @@ ar	على طريق دمنهور, دسوق	ecb629c1a5485057
 ar	على طريق دمنهور, دسوق،	857c1e233920c603
 ar	على طريق دمياط الشرقى	4662d0946c8cf1af
 ar	على طريق دمياط الشرقى،	828acb203f9e115b
+ar	على طريق دمياط, البستان	00ff18a8ad45dd4a
+ar	على طريق دمياط, البستان،	fc088f346ecdd2ae
 ar	على طريق دمياط, المنصوره الزراعى	d053d4e87661bfac
 ar	على طريق دمياط, المنصوره الزراعى،	8dacd2f721544ab0
+ar	على طريق دمياط, بورسعيد السريع	a459ddcfa9813c21
+ar	على طريق دمياط, بورسعيد السريع،	f2e9ae9238b66195
 ar	على طريق دمياط, راس البر	2fa6264223e235a7
 ar	على طريق دمياط, راس البر،	03da1c2dbfa74073
 ar	على طريق دمياط, شربين	b743ac0ef2446db4
@@ -885,6 +988,7 @@ ar	على طريق قنا, سفاجا،	d3c060663978515d
 ar	على طريق كفر الزيات, بركه السبع	e0f3924808118a6f
 ar	على طريق كفر الزيات, بركه السبع،	c3b1cad3ee3ca99b
 ar	على طريق كفر الشيخ	2f6cfe3a5867c00f
+ar	على طريق كفر الشيخ, المحله	320de13d9460ffc3
 ar	على طريق كفر الشيخ, المحله،	b8632430c3f30737
 ar	على طريق كفر الشيخ, طنطا الجديد	cf2edb69676d70f0
 ar	على طريق كفر الشيخ, طنطا الجديد،	5d09d5727b498e1c
@@ -919,6 +1023,8 @@ ar	على طريق منيا القمح, بنها	c9be7357ab2849a4
 ar	على طريق منيا القمح, بنها،	0031781fb593e628
 ar	على طريق ميت غمر, الزقازيق	39f4b32662104e09
 ar	على طريق ميت غمر, الزقازيق،	1533503ac822e05d
+ar	على طريق نجع الكرور, اسوان	4d8cda0c20195d83
+ar	على طريق نجع الكرور, اسوان،	3842ba9a5c8cdf77
 ar	على طريق نخل, صدر الحيطان	67004a81fc033435
 ar	على طريق نخل, صدر الحيطان،	3bfe1b4e9e4ace41
 ar	على طريق نخل, طابا	25c4765b6266d992
@@ -947,8 +1053,20 @@ ar	على كوبرى 6 أكتوبر	4799f88340f5dcbe
 ar	على كوبرى 6 أكتوبر،	7b0ee18b229bac3a
 ar	على كوبرى القبارى	1e0b850032b96cfa
 ar	على كوبرى القبارى،	3642ef7562d7a4be
+ar	على كوبرى اللواء عمر سليمان	9ab26c45cfed6c2a
+ar	على كوبرى اللواء عمر سليمان،	b55fce68ae85e90e
+ar	على كوبرى النيل العلوى	1c4e92f50ec97b45
+ar	على كوبرى النيل العلوى،	14e604eefe1a3071
+ar	على كوبرى الوسطى الجديد	50b87cbc8dbf2b85
+ar	على كوبرى الوسطى الجديد،	2afed9618dcc4931
+ar	على كوبرى دسوق العلوي	5b0d5894bdf2bf8d
+ar	على كوبرى دسوق العلوي،	1213e2262a33c8b9
 ar	على كوبرى دكتور كمال الجنزوري	5542d08f9642305e
 ar	على كوبرى دكتور كمال الجنزوري،	78a8d5c022abd25a
+ar	على كوبرى دمنهور العلوى	30b335a71fa1b32c
+ar	على كوبرى دمنهور العلوى،	aa23b413db5e4030
+ar	على كوبرى دندرة	32a7d86799c5a992
+ar	على كوبرى دندرة،	5fe5a97d3857ccf6
 ar	على كوبرى عين الصيره	00bbec443a093e61
 ar	على كوبرى عين الصيره،	044afc75fb8be955
 ar	على كوبرى متحف الحضاره	5c7dd11e77156a03
@@ -957,6 +1075,10 @@ ar	على كوبري 6 أكتوبر	4acf367df052e709
 ar	على كوبري 6 أكتوبر،	e54e18ead078615d
 ar	على كوبري ابو وافيه	7221bd633843156f
 ar	على كوبري ابو وافيه،	a8e82e4daa6cec9b
+ar	على كوبري ابيس	f6fe5221e8887e55
+ar	على كوبري ابيس،	93e5bbb0432c78e1
+ar	على كوبري الازهر	be1f9140b0717f36
+ar	على كوبري الازهر،	4c1f50b3e67a59d2
 ar	على كوبري الجلاء	cf840b7af488acc9
 ar	على كوبري الجلاء،	e20b1897b297dc9d
 ar	على كوبري الملك فيصل	826376135fa95448
@@ -973,10 +1095,16 @@ ar	على محور احمد عرابى	cde9678695b68f04
 ar	على محور احمد عرابى،	2d2042bbfb844b88
 ar	على محور التحرير	68fbd113f9be6376
 ar	على محور التحرير،	c3a1f623993c6092
+ar	على محور الجامعه الامريكيه	478315ba6e2772c4
+ar	على محور الجامعه الامريكيه،	e98252d782b747c8
+ar	على محور الدكتور كمال الجنزورى	44eaf02b9d63323e
+ar	على محور الدكتور كمال الجنزورى،	5be78e5190d053ba
 ar	على محور الدكتوره سميره موسى	4df429cd920958d4
 ar	على محور الدكتوره سميره موسى،	12006a7d5caa9e38
+ar	على محور السادات	ec6274753a1b4ee2
 ar	على محور السادات الجنوبي	8be574550d4fa41b
 ar	على محور السادات الجنوبي،	7080550c0a611eef
+ar	على محور السادات،	ddcb9d8321300766
 ar	على محور الشهيد	62f80d7d5354d3f2
 ar	على محور الشهيد باسم فكرى	7cd6df32ba2d615b
 ar	على محور الشهيد باسم فكرى،	7e1bdc90d1c0e6af
@@ -993,6 +1121,8 @@ ar	على محور الضبعه	580ae6bb8b0f7f69
 ar	على محور الضبعه،	3dc168770316a13d
 ar	على محور العبور	bfb61a056b440f1d
 ar	على محور العبور،	aedec183a76b47a9
+ar	على محور العروبة	6882281ded00567e
+ar	على محور العروبة،	9d1f7ff2ef30007a
 ar	على محور الفريق كمال عامر	d2c1f5c676c67b90
 ar	على محور الفريق كمال عامر،	308371a7fbab693c
 ar	على محور اللواء محمود نصر	da6dd8ed422d6538
@@ -1015,6 +1145,8 @@ ar	على محور ديروط الجديد	fd95b29034623e04
 ar	على محور ديروط الجديد،	a10f0c4fff305288
 ar	على محور ديروط, الفرافرة	95a82e3e972d395b
 ar	على محور ديروط, الفرافرة،	26e0c46dc3427eaf
+ar	على محور روكسى رمسيس	441656b1db80922d
+ar	على محور روكسى رمسيس،	574461204fd18d59
 ar	على محور سعد الدين الشاذلى	2db8cc08722c2bea
 ar	على محور سعد الدين الشاذلى،	e2607eefc9c36e4e
 ar	على محور سمالوط العلوى	960e25fa33891178
@@ -1047,6 +1179,12 @@ ar	على نخل - النفق	6b7cb5fc9846c446
 ar	على نخل - النفق،	b882c108acea6a02
 ar	على نفق الازهر	14e9d5e4cf11ca03
 ar	على نفق الازهر،	d54b916586709bf7
+ar	على نفق الشهيد احمد حمدى	6b8f516cc2a8b118
+ar	على نفق الشهيد احمد حمدى الشمالى	ab354f474290eb00
+ar	على نفق الشهيد احمد حمدى الشمالى،	d0e4f3920207204c
+ar	على نفق الشهيد احمد حمدى،	3e140c582622a5a4
+ar	على نفق الشهيد عبد المنعم رياض	afd11b65d03a3f2e
+ar	على نفق الشهيد عبد المنعم رياض،	bff2db667ff84e4a
 ar	على نفق تحيا مصر	6f132d76a5d61966
 ar	على نفق تحيا مصر،	c1caf8b99b98b922
 ar	عند التفريعة، خُد الشمال	b1f5368fc1a45f0b
@@ -1132,6 +1270,7 @@ ar	قرّبتي توصلي،	4a34a5fbcc0130a4
 ar	قرّبنا على المغرب، والكل مستعجل يروّح، خلّي بالك.	d8d635790769ba99
 ar	قرّبنا على المغرب، والكل مستعجل يروّح، خلّي بالِك.	f796b72c83b983e6
 ar	قرّبنا من الوقفة	a6e69682dece65cd
+ar	قرّبنا من الوقفة،	caeeb6237cd8e179
 ar	كل سنة وإنت طيب!	0a1caab717cde331
 ar	كل سنة وإنتي طيبة!	bbbbb12985e1fd2f
 ar	كمان تسعمية متر،	4b056f8b038a4368
@@ -1180,6 +1319,7 @@ ar	لف يمين خالص،	33f47d7ead74ecac
 ar	لف يمين هنا	e03059a6e85801b3
 ar	لف يمين هنا،	8f5c5a71422f5607
 ar	لف يمين،	fa36338db72a473b
+ar	لف يمين، وبعدين،	f00fc843682c2556
 ar	لفّي شمال	fab5a4a5225629f3
 ar	لفّي شمال خالص	73973cfa8cd46c3c
 ar	لفّي شمال خالص هنا	266cc939313a2ece
@@ -1334,8 +1474,10 @@ ar	هتأخّرِك حوالي عشر دقايق.	6750738c49040214
 ar	هتأخّرِك حوالي نص ساعة.	e29f052b04d07251
 ar	هتخش شمال	167666e7976dabf5
 ar	هتخش شمال،	17c07738d5b43181
+ar	هتخش على الطريق	7e5100f1f642f71f
 ar	هتخش على الطريق،	a6c26ea3c1fe042b
 ar	هتخش يمين	f6298d34841f7e46
+ar	هتخش يمين،	6793a6d0138e3402
 ar	هتخشّي شمال	a7c52289b5f54d9e
 ar	هتخشّي شمال،	95e180514259ad1a
 ar	هتخشّي على الطريق	462f4daa0c4c77ee
@@ -1373,6 +1515,7 @@ ar	هتلف شمال،	d8d9abbc4b8654c2
 ar	هتلف وترجع	74896125c4fd2cdb
 ar	هتلف وترجع،	a10344b36299882f
 ar	هتلف يمين خالص	19e02cc8b852a57a
+ar	هتلف يمين خالص،	2513a83c19600d3e
 ar	هتلفّي شمال	37b7acf182ff9a9d
 ar	هتلفّي شمال خالص	b9ea9194f4a2af8a
 ar	هتلفّي شمال خالص،	c8a37f0cce28aa6e
@@ -1421,6 +1564,8 @@ ar	هتوصلي، ومكانِك هيبقى على يمينِك	bbd117561ce066d9
 ar	هتوصلي، ومكانِك هيبقى على يمينِك،	458144266664740d
 ar	هتوصلي، ومكانِك هيبقى قدّامِك	dcca6f44092bd161
 ar	هتوصلي، ومكانِك هيبقى قدّامِك،	a6586a5ef66e7455
+ar	هغيّرلك الطريق.	b2dfddb8c093bd70
+ar	هغيّرلِك الطريق.	729b7088437ffeb1
 ar	هيوفّرلك حوالي أربع دقايق.	4285d1db6611b878
 ar	هيوفّرلك حوالي أربعتاشر دقيقة.	4089fcc6093716b6
 ar	هيوفّرلك حوالي اتناشر دقيقة.	247a8464260b54c9
@@ -1482,6 +1627,7 @@ ar	وصلت.	908911352885da92
 ar	وصلت، مكانك على شمالك.	0b72b13ee10fb4f4
 ar	وصلت، مكانك على يمينك.	fd45e86dbd155761
 ar	وصلت، مكانك قدّامك.	5139305f4bbd683b
+ar	وصلتي.	8268c8812bdd3a7f
 ar	وصلتي، مكانِك على شمالِك.	4326e4d9a3e6c54f
 ar	وصلتي، مكانِك على يمينِك.	631d88854aeee0a6
 ar	وصلتي، مكانِك قدّامِك.	44351687b2efa5e8
@@ -1490,12 +1636,15 @@ ar	وصلنا الوقفة، على شمالك.	db7e1033d4c6dcd1
 ar	وصلنا الوقفة، على شمالِك.	1a5e5ef39140d5ae
 ar	وصلنا الوقفة، على يمينك.	bb9c92519855e4ec
 ar	وصلنا الوقفة، على يمينِك.	b350194aa891b28f
+ar	وصلنا الوقفة، قدّامك.	c0538529320399c8
+ar	وصلنا الوقفة، قدّامِك.	65b3d56d5064808b
 ar	وصلنا بالسلامة، حمد الله على السلامة!	6e2b744f2c561e64
 ar	ولقيتلك طريق تاني،	7fd2431504c30da7
 ar	ولقيتلِك طريق تاني،	72a8ac5ba2afd51a
 ar	يعني هترجع من نفس الطريق	e06c479a0d7905b0
 ar	يعني هترجع من نفس الطريق،	cc68189082fc355c
 ar	يعني هترجعي من نفس الطريق	1796af27fc01f33d
+ar	يعني هترجعي من نفس الطريق،	659f2be0ff5ee3c9
 ar	يعني هتطلع يمين	4eb494c6b8c28f0b
 ar	يعني هتطلع يمين،	192c092d3c56417f
 ar	يعني هتطلعي يمين	61e08a01306d4c3e
@@ -1521,24 +1670,99 @@ en	1 kilometer.	88e10c6aba96f53c
 en	1 minute.	0f47d02e4cd2465e
 en	1.5 kilometers,	29ac996144bdddc0
 en	1.5 kilometers.	29ac9b6144bde126
+en	10 kilometers,	7b5fe1531141f14d
+en	10 kilometers.	7b5fdf531141ede7
 en	10 minutes.	058b70feb9f87e39
+en	10.5 kilometers,	2d43d6281be4a3b8
+en	10.5 kilometers.	2d43d8281be4a71e
 en	100 meters,	97d5dc4a38100a92
 en	100 meters.	97d5da4a3810072c
+en	100 minutes.	614e5e91c9f72a61
+en	101 minutes.	c99a6c9186514d98
+en	102 minutes.	c325d2e082bada27
+en	103 minutes.	183609ab6d2c85fe
+en	104 minutes.	d06f25113eafb77d
+en	105 minutes.	1d2332eb73ab4514
+en	106 minutes.	3742da99c3b46203
+en	107 minutes.	95104f452ac86b4a
+en	108 minutes.	2cc870ab6585f169
+en	109 minutes.	a01de12f87fd69e0
+en	11 kilometers,	4d32ca77a49e4cce
+en	11 kilometers.	4d32c877a49e4968
 en	11 minutes.	c60971d2a27b7b70
+en	11.5 kilometers,	e380d77f8a028eb3
+en	11.5 kilometers.	e380d97f8a029219
+en	110 minutes.	3498d23baadfc2ee
+en	111 minutes.	5c629790eee82497
+en	112 minutes.	6e52327525a45d48
+en	113 minutes.	4dca4db98db18c91
+en	114 minutes.	1ded232fa881a5fa
+en	115 minutes.	6d2686cf5d070db3
+en	116 minutes.	826530243dcd7b84
+en	117 minutes.	118a681a0963f72d
+en	118 minutes.	b76e246394b62036
+en	119 minutes.	6f8d59eea7c37d7f
+en	12 kilometers,	f3868563725b5b13
+en	12 kilometers.	f3868763725b5e79
 en	12 minutes.	8a6ea1d471db5b1f
+en	12.5 kilometers,	cc6747d3f3d9088a
+en	12.5 kilometers.	cc6745d3f3d90524
+en	120 minutes.	630cbd4367cd332b
+en	13 kilometers,	c60b1452413cc14c
+en	13 kilometers.	c60b1652413cc4b2
 en	13 minutes.	c69f3d83f950c5d6
+en	13.5 kilometers,	ceee277dd5c65bbd
+en	13.5 kilometers.	ceee257dd5c65857
+en	14 kilometers,	4e19bfa6f7f14109
+en	14 kilometers.	4e19bda6f7f13da3
 en	14 minutes.	6c27e4c882809d55
+en	14.5 kilometers,	a3c328acd8b2d4a4
+en	14.5 kilometers.	a3c32aacd8b2d80a
+en	15 kilometers,	277b4be11a2c41fa
+en	15 kilometers.	277b49e11a2c3e94
 en	15 minutes.	d659f8826922dc4c
+en	15.5 kilometers,	a75fa1bf908d72ff
+en	15.5 kilometers.	a75fa3bf908d7665
+en	16 kilometers,	9dc32887cca3079f
+en	16 kilometers.	9dc32a87cca30b05
+en	16 minutes.	c5272476e648b91b
+en	16.5 kilometers,	5c57f86e7c49ef76
+en	16.5 kilometers.	5c57f66e7c49ec10
+en	17 kilometers,	f9d1a04922704d38
+en	17 kilometers.	f9d1a2492270509e
+en	17 minutes.	950b0e4ed4d7fdc2
+en	17.5 kilometers,	1f1d1aded262cfd9
+en	17.5 kilometers.	1f1d18ded262cc73
+en	18 kilometers,	6c51f8b60f81dc75
+en	18 kilometers.	6c51f6b60f81d90f
+en	18 minutes.	122615a43fc73bb1
+en	18.5 kilometers,	880f8bb2a33131d0
+en	18.5 kilometers.	880f8db2a3313536
+en	19 kilometers,	356ad6f6d5dc89b6
+en	19 kilometers.	356ad4f6d5dc8650
+en	19 minutes.	d408cb90a2413168
+en	19.5 kilometers,	71f7ec187528512b
+en	19.5 kilometers.	71f7ee1875285491
 en	2 hours.	048ad4c41028cbf0
 en	2 kilometers,	7e33739f0edf0c44
 en	2 kilometers.	7e33759f0edf0faa
 en	2 minutes.	813a5bc62d61147e
 en	2.5 kilometers,	1e403e9773ee5125
 en	2.5 kilometers.	1e403c9773ee4dbf
+en	20 kilometers,	a8d66b7f1cce4956
+en	20 kilometers.	a8d6697f1cce45f0
 en	20 minutes.	8810728ece7b9288
 en	200 meters,	4f24eb8074fe3adb
 en	200 meters.	4f24ed8074fe3e41
+en	21 minutes.	0baf962e5443fdd1
+en	22 minutes.	488ed8859ede112e
+en	23 minutes.	b6143d6c0eac86d7
+en	24 minutes.	d63a69610b90adc4
 en	25 minutes.	d829a8389d1d006d
+en	26 minutes.	db5e297e847e9f3a
+en	27 minutes.	8641513fc492f1f3
+en	28 minutes.	c84cea06841ed590
+en	29 minutes.	6876427a359d4259
 en	3 kilometers,	87d8c84738f3886b
 en	3 kilometers.	87d8ca4738f38bd1
 en	3 minutes.	2c2a24fb42ef68a7
@@ -1547,7 +1771,15 @@ en	3.5 kilometers.	a48ebfbe341506ec
 en	30 minutes.	e6f10b7b73bc5843
 en	300 meters,	4726bf00985644f8
 en	300 meters.	4726c1009856485e
+en	31 minutes.	4dbca0c4e0a4fd8a
+en	32 minutes.	d39bcaf14672c4bd
+en	33 minutes.	dfe830e419ebad54
+en	34 minutes.	c929d039f40e4c67
 en	35 minutes.	e0d77442656e1e3e
+en	36 minutes.	0d968f73771bf7a1
+en	37 minutes.	367de03855dbb1d8
+en	38 minutes.	56ea6216431b2c0b
+en	39 minutes.	16e9629538aeb5f2
 en	4 kilometers,	7eb25c80f0f98252
 en	4 kilometers.	7eb25a80f0f97eec
 en	4 minutes.	8627850633dfd394
@@ -1556,7 +1788,15 @@ en	4.5 kilometers.	aa7de8c0c80ae1cd
 en	40 minutes.	417895e8b781910a
 en	400 meters,	9f3c2cbb996964a9
 en	400 meters.	9f3c2abb99696143
+en	41 minutes.	daad009f4a98ebc3
+en	42 minutes.	d3a42607f0c840d4
+en	43 minutes.	c757c0151d4f583d
+en	44 minutes.	d49369663c4ab1be
 en	45 minutes.	bce5c55dcaeadfe7
+en	46 minutes.	2a39d55c2cb84558
+en	47 minutes.	015284974df88b21
+en	48 minutes.	0aa557b90f8b4972
+en	49 minutes.	4aa6573a19f7bf8b
 en	5 kilometers,	c3463880c591d6a1
 en	5 kilometers.	c3463680c591d33b
 en	5 minutes.	3973772bfee445fd
@@ -1565,30 +1805,86 @@ en	5.5 kilometers.	bd6bced1e1a300b2
 en	50 minutes.	b8dc1f79e403b48d
 en	500 meters,	fa6aac6791c3520e
 en	500 meters.	fa6aaa6791c34ea8
+en	51 minutes.	69feca1aeff807e4
+en	52 minutes.	5f4d8f64ea2bc193
+en	53 minutes.	bab1ebf0a828155a
+en	54 minutes.	fe48d93ac4dae571
 en	55 minutes.	6e50dd9a86b6a128
+en	56 minutes.	43fcb187a1138a77
+en	57 minutes.	72b7ec2d750c7dce
+en	58 minutes.	4490659ed0108415
+en	59 minutes.	7496b312e9ce390c
 en	6 kilometers,	3a05ed6a260940b0
 en	6 kilometers.	3a05ef6a26094416
 en	6 minutes.	fe14a15feafcf9ca
 en	6.5 kilometers,	b61f27471b683d01
 en	6.5 kilometers.	b61f25471b68399b
+en	60 minutes.	54f2eb6a5a0f3adc
 en	600 meters,	72176f4646dcecb7
 en	600 meters.	7217714646dcf01d
+en	61 minutes.	090e84520a4e77e5
+en	62 minutes.	21ef8eb7bdecbdd2
+en	63 minutes.	14adfadc053c37eb
+en	64 minutes.	01df7c1194a93400
+en	65 minutes.	e50f0b888a331089
+en	66 minutes.	a2590e31ce5af9a6
+en	67 minutes.	7936406a3755052f
+en	68 minutes.	8dfafc92e8b77034
+en	69 minutes.	d44521a6a29ef29d
 en	7 kilometers,	2936d36a7ea65c97
 en	7 kilometers.	2936d56a7ea65ffd
 en	7 minutes.	a0472cb483e8f083
 en	7.5 kilometers,	4a8604740d20235e
 en	7.5 kilometers.	4a8602740d201ff8
+en	70 minutes.	a9d0328fe5891a57
 en	700 meters,	d12d11bc4b6ad784
 en	700 meters.	d12d13bc4b6adaea
+en	71 minutes.	3c4acda975baa4ae
+en	72 minutes.	ff6b8b522b209151
+en	73 minutes.	7bcc67b2a5582608
+en	74 minutes.	79fd46639b6f8573
+en	75 minutes.	cf1a1ea25b5b32ba
+en	76 minutes.	cbe59d5c73f993ed
+en	77 minutes.	c9f65e84e26d4144
+en	78 minutes.	249497874815ab3f
+en	79 minutes.	b1bcbf677638e9f6
 en	8 kilometers,	9b2fc45d547643de
 en	8 kilometers.	9b2fc25d54764078
 en	8 minutes.	0922334a4831f860
+en	8.5 kilometers,	1a35834fb46d6d23
+en	8.5 kilometers.	1a35854fb46d7089
+en	80 minutes.	97e864be338bba9e
 en	800 meters,	785068f3f5dd5d15
 en	800 meters.	785066f3f5dd59af
+en	81 minutes.	9b9abc921afcb6c7
+en	82 minutes.	a2b97f7e717457b8
+en	83 minutes.	7dac70df802d3e81
+en	84 minutes.	60a688e591075dea
+en	85 minutes.	b6f4b5ac8a12bd23
+en	86 minutes.	a683124b3afe4934
+en	87 minutes.	eccd375ef4e5cb9d
+en	88 minutes.	bae123ea20a1d2a6
+en	89 minutes.	91be5622899bde2f
+en	9 kilometers,	e7f2f45e8234341d
+en	9 kilometers.	e7f2f25e823430b7
 en	9 minutes.	95ccc2c625ba7fe9
+en	9.5 kilometers,	95d9516d8b6db368
+en	9.5 kilometers.	95d9536d8b6db6ce
+en	90 minutes.	17f3a10a7d676a51
 en	900 meters,	b335d9b059313e8a
 en	900 meters.	b335d7b059313b24
+en	91 minutes.	94547d6af79eff08
+en	92 minutes.	c258484837cff357
+en	93 minutes.	54d2e361c8017dae
+en	94 minutes.	e46db314c6406ced
+en	95 minutes.	e27e743d34b41a44
+en	96 minutes.	92855c1bedb65e73
+en	97 minutes.	e7a2345aada20bba
+en	98 minutes.	74ba4d565ec0aed9
+en	99 minutes.	d490f4e2ad424210
 en	A faster route saves about	8279827517199573
+en	Accident 1 kilometer ahead.	a3432eda4d42edaa
+en	Accident 500 meters ahead.	71c185c8f92032c0
 en	Accident reported 1 kilometer ahead, drive carefully.	bb7a82be243c1e2c
 en	Accident reported 500 meters ahead, drive carefully.	f204e905af488ad8
 en	Accident reported in	e1306bbb7b532e16
@@ -1600,6 +1896,8 @@ en	Bear left,	dc044bffaddb0198
 en	Bear left.	dc044dffaddb04fe
 en	Bear right,	8a557bfe8a243887
 en	Bear right.	8a557dfe8a243bed
+en	Camera 1 kilometer ahead.	2f589a372abb8458
+en	Camera 500 meters ahead.	07e2ba1ae7dfdde6
 en	Continue for 1 kilometer.	f08405e7b7f3a0a8
 en	Continue for 1.5 kilometers.	0e8dc225e4a5382a
 en	Continue for 10 kilometers.	98c1718f3cbbc4a3
@@ -1719,6 +2017,7 @@ en	In 10 kilometers,	dd401f111746a1e2
 en	In 100 kilometers,	f01e5fd5dcd55dc0
 en	In 100 meters,	039b97052a6bdbff
 en	In 1000 kilometers,	f3f598ab5230f33a
+en	In 1000 meters,	4f0a36ca8768f0f9
 en	In 11 kilometers,	e21b5e6dbffba531
 en	In 110 kilometers,	dd6bb945c77ba0a1
 en	In 1100 kilometers,	f6bafe4b2fa7a311
@@ -1766,12 +2065,14 @@ en	In 300 kilometers,	985d754609f91b52
 en	In 300 meters,	e6d671218c923251
 en	In 35 kilometers,	c0d442aaec2aa0a3
 en	In 350 kilometers,	974e116f8660415f
+en	In 350 meters,	35af24f53944ac3c
 en	In 4 kilometers,	9c4d71d398f0a373
 en	In 40 kilometers,	e27f0463e9709cef
 en	In 400 kilometers,	19bd7627fa54eda3
 en	In 400 meters,	5a65620e151eca60
 en	In 45 kilometers,	fc812a033314169c
 en	In 450 kilometers,	c0a3340ee08b339e
+en	In 450 meters,	2ea729d1008421fd
 en	In 5 kilometers,	9e9511b2e4aa98ac
 en	In 50 kilometers,	3272f82b73a9b5ee
 en	In 50 meters,	30e1ef7e8432398d
@@ -1779,30 +2080,37 @@ en	In 500 kilometers,	3bacf95c1796c874
 en	In 500 meters,	9c20c2ef285ff903
 en	In 55 kilometers,	d3c92bc6a905eca9
 en	In 550 kilometers,	61491dfed601b509
+en	In 550 meters,	d5ed16d5c1801836
 en	In 6 kilometers,	4f24a9e48e8e882d
 en	In 60 kilometers,	ad474ca40aea7a65
 en	In 600 kilometers,	27b02bb63640cfad
 en	In 600 meters,	e190f4986913171a
 en	In 65 kilometers,	03cafbc0719c6732
 en	In 650 kilometers,	4d3dbc40b79a5750
+en	In 650 meters,	0b2d156aa734840f
 en	In 7 kilometers,	1ede110b56aebe2e
 en	In 70 kilometers,	50df86a37430ef34
 en	In 700 kilometers,	fcce45550ffbe606
 en	In 700 meters,	0559a4a40ee079a5
 en	In 75 kilometers,	5010a339c845efc7
 en	In 750 kilometers,	ac30e56d5aae9dab
+en	In 750 meters,	aef73bde97e6e1a8
 en	In 8 kilometers,	b1c04a043c1fb9e7
 en	In 80 kilometers,	76629230bef8f14b
 en	In 800 kilometers,	077258aab6f27ab7
 en	In 800 meters,	a1c69eead40fa894
 en	In 85 kilometers,	e7015b4cbf145090
 en	In 850 kilometers,	e5e6e99aeb485c0a
+en	In 850 meters,	41be2c7056f09749
 en	In 9 kilometers,	582c03dfcadd82c0
 en	In 90 kilometers,	cb48558aca07d23a
 en	In 900 kilometers,	ff210a1d177d80a8
 en	In 900 meters,	431317a133e77ec7
 en	In 95 kilometers,	2660b955529f908d
 en	In 950 kilometers,	867f83911c2a2cc5
+en	In 950 meters,	fb36e29cf547c352
+en	Incident 1 kilometer ahead.	d8063c06ca8c2d1f
+en	Incident 500 meters ahead.	bc026e3e4b8e717b
 en	Incident reported 1 kilometer ahead.	44fe4ebdd470bed4
 en	Incident reported 500 meters ahead.	f6d3bb90d552ca42
 en	It continues for about	cc3354e515a5a230
@@ -1832,6 +2140,8 @@ en	Mobile speed camera in 500 meters,	ea4b75768c89486b
 en	Mobile speed camera in 500 meters.	ea4b77768c894bd1
 en	Okay, switched to the faster route.	c83e21220581b4e0
 en	Okay, taking this route.	2c8fcb183f4e1ebc
+en	Optional, you can take the bridge to skip ahead; it rejoins your road, either one works.	e0f49fd203285ed4
+en	Optional, you can take the underpass to skip ahead; it rejoins your road, either one works.	c130c1d585841152
 en	Optional: you can take the bridge to skip ahead. It rejoins your road, either one works.	d03b65cd834f1f31
 en	Optional: you can take the underpass to skip ahead. It rejoins your road, either one works.	c39cfb7ea8be014f
 en	Police reported 1 kilometer ahead.	bbfddea24978a9b8
@@ -1945,28 +2255,125 @@ en	about 1 hour and 30 minutes	35d64fa4fc6c260a
 en	about 1 hour and 45 minutes	7fa2dc8ef01f575a
 en	about 1 minute	fa105f5783997dbb
 en	about 10 minutes	001c1dfd4e936ba2
+en	about 100 minutes	96b8e5c5d4e9af90
+en	about 101 minutes	2af262af25b09c0f
+en	about 102 minutes	7e00f567c4998a22
+en	about 103 minutes	e60e39c04319dc11
+en	about 104 minutes	d8772c8ce2eb6354
+en	about 105 minutes	477eb85cd612d583
+en	about 106 minutes	9bf4127ae4b9c196
+en	about 107 minutes	a874c2fa610b0de5
+en	about 108 minutes	5b3df1ec0b7431d8
+en	about 109 minutes	5b24c149b91d0197
 en	about 11 minutes	68296255cd13bd91
+en	about 110 minutes	4561473089d42901
+en	about 111 minutes	ba17261f6a913e92
+en	about 112 minutes	81c97a2f333892bf
+en	about 113 minutes	f65d6246be765300
+en	about 114 minutes	f399e5a03d006d95
+en	about 115 minutes	af0f3c81a58d3806
+en	about 116 minutes	90107e1f0cde9673
+en	about 117 minutes	093a1be9a0117c84
+en	about 118 minutes	f5a7079b3374a9e9
+en	about 119 minutes	a5b4c41ac58c735a
 en	about 12 minutes	18d40e5b5ee39110
+en	about 120 minutes	db5dfffa0dfcf4ca
 en	about 13 minutes	ad0d8b44afaa7d8f
 en	about 14 minutes	1e0f3b106eb3a316
 en	about 15 minutes	2a8feb8feb04ef65
+en	about 16 minutes	5a9255226ce544d4
+en	about 17 minutes	c999e0f2600cb703
+en	about 18 minutes	b85c1591978951ea
+en	about 19 minutes	5c5730dc10b59c39
 en	about 2 hours	7368ab8f5cb45917
 en	about 2 minutes	024de00f191843b9
 en	about 20 minutes	f636496aeedaa819
+en	about 21 minutes	4ed52e2072cb34ca
+en	about 22 minutes	f48386f398e2b277
+en	about 23 minutes	f9f0af3fb57d51b8
+en	about 24 minutes	2f6cbfedcd1357ed
 en	about 25 minutes	c5d625dfffde161e
+en	about 26 minutes	64cbc8f8ee2b3deb
+en	about 27 minutes	da105a77f974e29c
+en	about 28 minutes	c2161523344d4f71
+en	about 29 minutes	175fbb11a45f3b02
 en	about 3 minutes	5e52c4c49febf96a
 en	about 30 minutes	2886442b1092b948
+en	about 31 minutes	1161807000d8f047
+en	about 32 minutes	f31cfde025879f1a
+en	about 33 minutes	8653745370162fa9
+en	about 34 minutes	e15049408813dc6c
 en	about 35 minutes	7ea4c92d3d94243b
+en	about 36 minutes	06004fd5f01c47ae
+en	about 37 minutes	078e6db1b95afa7d
+en	about 38 minutes	9641265df24459c0
+en	about 39 minutes	7357bc4fb0ed477f
 en	about 4 minutes	7241146c3ba4648b
 en	about 40 minutes	20057adf260491c7
+en	about 41 minutes	372a3e9a35be5ac8
+en	about 42 minutes	94f76ec29541d129
+en	about 43 minutes	01c0f84f4ab3409a
+en	about 44 minutes	8d48c39c62bfc5bb
 en	about 45 minutes	eff443afad3f7dec
+en	about 46 minutes	16326820de869bfd
+en	about 47 minutes	14a44a451547e92e
+en	about 48 minutes	81fbb6bed618e8ff
+en	about 49 minutes	a4e520cd176ffb40
 en	about 5 minutes	51a329d671a4cebc
 en	about 50 minutes	4536090852846bfe
+en	about 51 minutes	36be163a7259bf4d
+en	about 52 minutes	89028642675088fc
+en	about 53 minutes	374aac1c55efbfcb
+en	about 54 minutes	2a0f08eda7b801aa
 en	about 55 minutes	39ad3c7b0ec3fdf9
+en	about 56 minutes	4f0c0ddda59cc318
+en	about 57 minutes	ffde52e9825793d7
+en	about 58 minutes	a0ec03d9adbc31d6
+en	about 59 minutes	4d2e549a2a45a025
 en	about 6 minutes	bf7e86dba2e76e0d
+en	about 60 minutes	bf93726494d2faf5
+en	about 61 minutes	35c06bdabc2d7666
+en	about 62 minutes	b309809678dcf3d3
+en	about 63 minutes	f8ab2d3854a2e964
+en	about 64 minutes	685949a7f5d0d361
+en	about 65 minutes	2f8bb2e8aa6276f2
+en	about 66 minutes	713b8b7de7cbb29f
+en	about 67 minutes	a9420dd3feff6ee0
+en	about 68 minutes	08d83cdff31c8e9d
+en	about 69 minutes	10483fa22fb277ce
 en	about 7 minutes	2db0e706646635be
+en	about 70 minutes	d196c228987252b4
+en	about 71 minutes	033abb36128637e3
+en	about 72 minutes	ad929fa5f7e4daf6
+en	about 73 minutes	85ec6be5e4c7e3c5
+en	about 74 minutes	1274f6dc12cb8e70
+en	about 75 minutes	2965eff4a57afa6f
+en	about 76 minutes	2603b580c98adc82
+en	about 77 minutes	d0ba0f925978f0f1
+en	about 78 minutes	e8b454e71ea0841c
+en	about 79 minutes	736fc3681356df6b
 en	about 8 minutes	53043a77b80d250f
+en	about 80 minutes	95c18bb82e85b0d3
+en	about 81 minutes	db63385a0a4ba664
+en	about 82 minutes	a24b7d864a7bb7f5
+en	about 83 minutes	187876fc71d63366
+en	about 84 minutes	53f3969f9d746f9f
+en	about 85 minutes	8bfa18f5b4a82be0
+en	about 86 minutes	4b1154c9ab799061
+en	about 87 minutes	1243be0a600b33f2
+en	about 88 minutes	9d236a130a96b0db
+en	about 89 minutes	f57214b92c048f0c
 en	about 9 minutes	becabd8e67463890
+en	about 90 minutes	403133b14d9f934a
+en	about 91 minutes	e7924efbc9af0699
+en	about 92 minutes	eb4cb4d09051b038
+en	about 93 minutes	e5df8c8473b710f7
+en	about 94 minutes	b7322b70dab2749e
+en	about 95 minutes	20c8c57ea7e7b66d
+en	about 96 minutes	cb6c6008d449411c
+en	about 97 minutes	5627ce89c8ff9c6b
+en	about 98 minutes	08bbc0a27f339982
+en	about 99 minutes	b3721ab40f21adf1
 en	at the fork, keep left.	2e00ef5981cda4a9
 en	at the fork, keep right.	927f88630acc1fe8
 en	at the roundabout,	804bfbb31d56dfa8
