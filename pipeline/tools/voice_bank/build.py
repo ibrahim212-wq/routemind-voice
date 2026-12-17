@@ -941,6 +941,35 @@ class Build:
         self.save()
         return n
 
+    def recheck(self):
+        """A clip that waits for a human listen only because a CHECK was wrong passes without a new recording: every
+        stored read-back is compared again with today's rules (no request, no quota). Only a take the pace, the pitch
+        and the phone listener already accepted can pass."""
+        n = 0
+        for r in self.s["segs"].values():
+            if r["status"] != "listen" or r["lang"] != "ar":
+                continue
+            for t in r["takes"]:
+                ph = t.get("phones")
+                if t.get("gate") or not t.get("pace_ok") or ph is None or ph.get("hard") or not self.f0_ok(r, t):
+                    continue
+                for l in t.get("listens") or []:
+                    if not str(l.get("model") or "").startswith("azure-stt") or l.get("dialect_ok") is False:
+                        continue
+                    chk = read_back_stt(r, (l.get("judge") or {}).get("transcript", ""))
+                    if not chk["text_ok"]:
+                        continue
+                    t["verdict"] = {"judge": l["judge"], "check": chk, "dialect_ok": l.get("dialect_ok"),
+                                    "listens": len(t["listens"]), "f0_cents": t.get("f0_cents")}
+                    t["pass"] = True
+                    r["status"] = "pass"
+                    break
+                if r["status"] == "pass":
+                    n += 1
+                    break
+        self.save()
+        return n
+
     def retake(self, order):
         """The failed clips again — Gemini batched with the rest of the queue's retakes (the next SAY spelling)."""
         self.settle()

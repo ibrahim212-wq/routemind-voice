@@ -246,6 +246,8 @@ def recognize(audio, lang):
         os.makedirs(os.path.dirname(p), exist_ok=True)
         io.open(p, "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False))
         return out
+    if str(last).startswith("HTTP 429"):            # still rate limited after every wait: the next run resumes
+        raise Exhausted("azure stt: %s" % last)
     raise SttError("azure stt gave up: %s" % last)
 
 

@@ -196,6 +196,7 @@ def synth(doc, fmt=WAV_FMT, purpose="audition", cache=True):
     L = ledger()
     n = billable(doc)
     L.check(n, purpose)
+    limited = False
     for attempt in range(4):
         w = _LAST["t"] + MIN_GAP_S - time.time()
         if w > 0:
@@ -207,6 +208,7 @@ def synth(doc, fmt=WAV_FMT, purpose="audition", cache=True):
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")
             L.fail(e.code, body or e.reason)
+            limited = e.code == 429
             if e.code == 429:
                 ra = e.headers.get("Retry-After")
                 wait = float(ra) if ra and ra.isdigit() else 10.0 * (attempt + 1)
@@ -242,6 +244,8 @@ def synth(doc, fmt=WAV_FMT, purpose="audition", cache=True):
             open(ap, "wb").write(audio)
             io.open(mp, "w", encoding="utf-8").write(json.dumps(meta))
         return audio, meta
+    if limited:                                     # still rate limited after every wait: the next run resumes
+        raise Exhausted("azure 429: still rate limited after every retry")
     raise AzureError("azure: gave up after retries")
 
 

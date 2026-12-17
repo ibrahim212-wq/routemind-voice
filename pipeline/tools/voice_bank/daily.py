@@ -234,6 +234,7 @@ def main(argv=None):
         step(rec, "ar judge (new clips)", lambda: open_b("ar").judge(order=order, langs=("ar",)))
         step(rec, "sekka live (judge)", lambda: "%d replies wait" % SK.judge(need_phones=not a.no_phones))
         step(rec, "ar settle", lambda: "%d wait for a human listen" % open_b("ar").settle())
+        step(rec, "ar recheck", lambda: "%d passed on today's rules" % open_b("ar").recheck())
     if "en" in langs:
         # Azure has no daily request quota and the STT judge none either: render → judge → re-render the failed
         # clips (build.EN_RETAKE_RATES) → judge, until nothing is left to retake — all in this run

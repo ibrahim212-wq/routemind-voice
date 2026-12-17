@@ -840,6 +840,15 @@ def wer(a, b):
     return prev[-1] / float(len(a))
 
 
+def epenthetic(word, src_words):
+    """A «feminine» form that is only the helping vowel Cairenes put before a «ي»: «هتلف يمين» is said
+    hatliffi-yimīn, and a recogniser writes «هتلفي يمين» for the masculine words. True = `word` is a source word plus
+    «ي» and that source word is followed by one beginning with «ي»."""
+    if not word.endswith("ي"):
+        return False
+    return any(a == word[:-1] and b.startswith("ي") for a, b in zip(src_words, src_words[1:]))
+
+
 def text_check(line, heard):
     if line["lang"] == "en":
         w = wer(en_words(line["plain"]), en_words(heard))
@@ -850,7 +859,7 @@ def text_check(line, heard):
     masc = set(ar_words(src))
     fem_markers = sorted(set(ar_words(line.get("fem_plain") or "")) - masc)
     heard_w = set(ar_words(heard))
-    feminized = [w for w in fem_markers if w in heard_w]
+    feminized = [w for w in fem_markers if w in heard_w and not epenthetic(w, ar_words(src))]
     missing = pronounce.missing_words(src, heard)
     probs = list(crit) + ["feminized «%s»" % w for w in feminized]
     if c > CER_PASS:

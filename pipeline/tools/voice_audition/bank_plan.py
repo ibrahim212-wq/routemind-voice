@@ -129,6 +129,25 @@ def english_segments(roads=()):
               "Okay, switched to the faster route.", "You've arrived.", "You're here.", "Stop reached.",
               "Good morning.", "Good afternoon.", "Good evening."):
         add("event", s)
+    # THE HOSTS' OWN LINES, word for word (2026-12-17; held by tool/voice_bank_remote_parity.py «APP LINES»): the
+    # bridge voice's distances are rounded to 50 m (BridgeAnalyzer.preLine), TrafficAdvisor says its minutes and
+    # kilometres as they are (enMinutes / enDist), CarPlay's tracked report card has its own short words, and the
+    # optional bridge closes with its own sentence (the reader's fold reads the dash as the comma spelled here).
+    for n in range(50, 1001, 50):
+        add("lead", "In %d meters," % n)
+    for n in range(2, 121):
+        add("traffic", "%d minutes." % n)
+        add("traffic", "about %d minutes" % n)
+    add("traffic", "1 minute.")
+    add("traffic", "about 1 minute")
+    for m in range(8500, 20001, 500):
+        add("traffic", ta_dist(float(m)) + ".")
+        add("traffic", ta_dist(float(m)) + ",")
+    for d in ("500 meters", "1 kilometer"):
+        for k in ("Camera", "Accident", "Incident"):
+            add("report", "%s %s ahead." % (k, d))
+    for obj in ("the bridge", "the underpass"):
+        add("bridge", "Optional, you can take %s to skip ahead; it rejoins your road, either one works." % obj)
     for r in roads:
         if r.get("en"):
             add("road", "onto %s." % r["en"])
